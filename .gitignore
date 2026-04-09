@@ -1,0 +1,6 @@
+.wp_token.json
+__pycache__/
+*.pyc
+*.phar
+.env
+credentials*.json
